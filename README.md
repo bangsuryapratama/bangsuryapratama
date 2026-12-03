@@ -115,13 +115,6 @@ Experimenting, breaking things, and improving through hands-on practice.
 
 ## GitHub analytics
 
-<div align="center">
-
-<img alt="GitHub stats" width="49%" src="https://github-readme-stats.vercel.app/api?username=bangsuryapratama&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img alt="Top languages" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bangsuryapratama&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
 <img alt="GitHub streak" width="95%" src="https://streak-stats.demolab.com/?user=bangsuryapratama&theme=tokyonight&hide_border=true" />
 
 </div>
