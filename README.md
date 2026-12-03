@@ -102,14 +102,6 @@ Experimenting, breaking things, and improving through hands-on practice.
 
 ---
 
-## Projects
-
-Areas I like building around: **personal productivity**, **personal finance**, **AI-powered apps**, and **developer tools**.
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [Project name](https://github.com/bangsuryapratama/repo) | One-line description of what it does. | Laravel · React |
-| [Project name](https://github.com/bangsuryapratama/repo) | One-line description of what it does. | Flutter · Firebase |
 
 <div align="center">
 
