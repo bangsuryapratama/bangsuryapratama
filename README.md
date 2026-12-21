@@ -111,16 +111,6 @@ Experimenting, breaking things, and improving through hands-on practice.
 
 </div>
 
----
-
-## GitHub analytics
-
-<img alt="GitHub streak" width="95%" src="https://streak-stats.demolab.com/?user=bangsuryapratama&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## Beyond the code
 
 I'm not trying to know everything overnight. I'd rather stay curious, build things, make mistakes, and get better one step at a time.
