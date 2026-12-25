@@ -6,7 +6,7 @@
 
 <img alt="Rich in Peace" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2500&pause=1500&color=6366F1&center=true&vCenter=true&width=420&height=40&lines=Rich+in+Peace" />
 
-<i>Curious about technology, passionate about building, always learning.</i>
+<i>Curious about technology, passionate about building, always learning for rich life soon.</i>
 
 <br/><br/>
 
